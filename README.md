@@ -1,21 +1,17 @@
-# React + TypeScript + Vite + shadcn/ui
+# Financial Dashboard
 
-This is a template for a new Vite project with React, TypeScript, and shadcn/ui.
+A **modern financial dashboard** built with **React**, **Tailwind CSS**, and **Shadcn UI** that provides users with actionable insights into their finances. Track income, expenses, and spending patterns with an intuitive interface and interactive visualizations.
 
-## Adding components
+## Features
 
-To add components to your app, run the following command:
+- **Interactive Charts:** Visualize income, expenses, and savings trends.
+- **Personalized Insights:** Get insights based on your financial data.
+- **Responsive Design:** Mobile-friendly layout using Tailwind CSS and Shadcn components.
+- **Easy Data Integration:** Connect and analyze financial data from multiple sources.
 
-```bash
-npx shadcn@latest add button
-```
+## Tech Stack
 
-This will place the ui components in the `src/components` directory.
-
-## Using components
-
-To use the components in your app, import them as follows:
-
-```tsx
-import { Button } from "@/components/ui/button"
-```
+- **React** – Frontend framework for building dynamic UI
+- **Tailwind CSS** – Utility-first CSS framework for styling
+- **Shadcn UI** – Prebuilt components for consistent design
+- **Charting Libraries** – Recharts for data visualization
